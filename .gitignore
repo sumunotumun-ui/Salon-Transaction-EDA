@@ -1,0 +1,17 @@
+# Python cache files
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# Jupyter files
+.ipynb_checkpoints/
+
+# Pytest files
+.pytest_cache/
+
+# System files
+.DS_Store
+Thumbs.db
