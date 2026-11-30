@@ -1,0 +1,651 @@
+date,service,price,quantity,customer_name,payment_method,stylist
+2026-09-24,Waxing,642,3,Corey,UPI,Ronald
+2026-10-02,Hair Styling,670,3,John,Card,Tommy
+2026-05-03,Hair Spa,824,3,Denise,Cash,Margaret
+2026-07-03,Manicure,453,3,Stephanie,Card,Ryan
+2026-04-28,Pedicure,451,2,Amber,Card,Krista
+2026-07-03,Hair Coloring,1170,1,Charlotte,Card,James
+2025-12-20,Facial,1038,1,David,UPI,Julie
+2025-11-30,Hair Spa,764,2,Wendy,Card,Antonio
+2026-08-04,Waxing,600,3,Chelsea,Cash,Sandra
+2026-07-24,Hair Spa,800,3,Mark,Cash,Elizabeth
+2026-08-18,Haircut,267,1,Sean,Card,Casey
+2026-01-25,Hair Coloring,1158,2,Diana,Cash,Marcus
+2026-01-14,Hair Coloring,1233,3,Kenneth,UPI,Frank
+2026-09-17,Manicure,357,3,Heather,UPI,Tyler
+2025-12-10,Facial,1030,2,Julia,Card,Angela
+2026-04-04,Facial,1083,2,Carmen,Card,Patrick
+2026-05-17,Manicure,403,1,Laura,UPI,Anna
+2026-07-11,Hair Coloring,1193,2,Jennifer,Card,Amber
+2025-11-30,Facial,963,3,Kim,UPI,Jeremy
+2026-10-11,Hair Styling,689,1,Rhonda,Cash,Jennifer
+2026-04-18,Hair Coloring,1260,1,Robert,Card,Stephen
+2026-06-24,Haircut,373,1,Pamela,Cash,Tiffany
+2026-08-24,Pedicure,464,1,Michael,Cash,Catherine
+2026-02-07,Haircut,320,1,Kimberly,Cash,Amy
+2026-08-29,Manicure,485,3,Susan,UPI,Michael
+2026-11-22,Hair Spa,830,3,Steven,UPI,David
+2026-11-26,Haircut,372,1,Brian,Card,Julie
+2026-06-18,Waxing,590,3,Ashley,Cash,Nicholas
+2026-05-10,Hair Styling,661,2,Robert,Cash,Nicole
+2026-05-03,Hair Styling,800,2,Michelle,Cash,Bradley
+2026-07-07,Hair Spa,853,2,Theresa,UPI,Jaime
+2026-04-30,Hair Spa,850,3,Rhonda,Card,Michael
+2026-02-15,Hair Spa,750,1,Susan,Card,Dakota
+2026-07-11,Waxing,691,3,Kristen,UPI,Cassandra
+2026-04-06,Haircut,264,2,Omar,Card,Christina
+2026-09-01,Manicure,412,3,Alex,Cash,Sarah
+2026-05-10,Manicure,445,2,Nathan,Cash,Kevin
+2026-02-01,Waxing,692,3,Linda,Cash,Renee
+2026-08-09,Manicure,362,3,Angela,UPI,Randall
+2026-07-12,Hair Spa,835,2,Deborah,Card,Dustin
+2026-03-13,Pedicure,511,1,Brandon,Cash,Ebony
+2026-01-19,Facial,977,2,Jonathan,Card,Kristi
+2026-11-18,Hair Spa,877,2,Connie,UPI,Morgan
+2026-04-02,Manicure,478,1,Stephen,UPI,Mark
+2026-07-05,Facial,1070,1,James,Cash,Daniel
+2026-10-31,Hair Spa,852,2,John,UPI,Wesley
+2026-07-24,Haircut,311,1,Mark,Cash,Sarah
+2026-06-24,Hair Spa,808,2,Paula,Cash,Mitchell
+2026-04-16,Manicure,462,2,Steven,Cash,Annette
+2026-06-28,Hair Coloring,1201,2,Kevin,UPI,Tonya
+2026-07-31,Hair Coloring,1280,1,Linda,Cash,Robert
+2026-04-11,Haircut,330,3,Bridget,Cash,Leonard
+2026-11-21,Hair Coloring,1279,2,Michael,UPI,Michelle
+2026-11-09,Pedicure,578,3,Kimberly,Card,Michael
+2026-02-19,Hair Coloring,1202,2,Robert,Card,Valerie
+2026-05-12,Hair Styling,717,3,James,UPI,Paul
+2026-10-08,Hair Styling,772,1,Kristy,UPI,Jill
+2026-04-07,Facial,973,1,Elizabeth,Card,Amber
+2026-03-26,Facial,1088,3,Cynthia,Cash,Jason
+2026-04-23,Haircut,373,3,Christina,Card,Tracy
+2026-04-17,Hair Styling,742,3,Adam,UPI,Nathan
+2026-09-05,Manicure,496,2,Joshua,UPI,Charles
+2026-01-27,Waxing,696,3,Cindy,Cash,Sandra
+2026-06-20,Haircut,377,3,Karina,Card,Karen
+2026-01-15,Hair Styling,778,3,Roberta,Cash,Stephen
+2026-04-28,Haircut,400,3,Katelyn,Card,Kathleen
+2026-08-29,Hair Coloring,1248,3,Angela,Card,Paul
+2026-10-12,Hair Styling,709,1,Bruce,Card,Rebecca
+2026-01-30,Haircut,297,2,Randall,Cash,Jason
+2026-07-25,Pedicure,458,1,Natalie,UPI,Eric
+2026-06-05,Hair Spa,797,3,Andrew,Card,Kim
+2025-12-02,Hair Styling,765,3,Shane,Cash,Megan
+2026-01-30,Hair Styling,753,2,Kristen,UPI,James
+2026-07-14,Hair Styling,748,1,Brandon,Cash,Alex
+2025-12-24,Hair Coloring,1277,2,Amber,Card,Noah
+2025-12-24,Hair Coloring,1203,3,Jennifer,Cash,Tracey
+2026-11-21,Haircut,317,1,Johnny,Card,James
+2026-06-10,Pedicure,497,3,Jeffery,UPI,Jesus
+2026-07-07,Haircut,377,1,Corey,UPI,Brenda
+2026-10-22,Hair Spa,868,2,Joshua,Card,Sabrina
+2026-04-28,Facial,987,2,Jerry,Cash,Jennifer
+2026-02-04,Hair Spa,757,3,Grant,UPI,Rhonda
+2026-07-26,Hair Coloring,1170,2,Brandon,Cash,Stephanie
+2025-12-15,Manicure,460,1,Logan,Cash,Michael
+2026-03-04,Manicure,410,3,Christina,UPI,Thomas
+2026-10-01,Hair Styling,698,1,Charles,Card,Phillip
+2026-09-03,Pedicure,495,1,Michele,Card,Jon
+2026-01-23,Hair Spa,873,1,Tammy,Cash,Daniel
+2026-07-12,Hair Styling,742,1,Joshua,Card,Samuel
+2026-04-12,Pedicure,544,3,Brandi,Cash,Daniel
+2026-03-29,Manicure,416,2,Jimmy,Cash,Eric
+2026-08-30,Hair Coloring,1203,2,Kevin,UPI,Bryan
+2026-09-01,Hair Styling,673,2,James,UPI,Danielle
+2025-12-09,Facial,1100,2,Jared,UPI,Juan
+2026-11-22,Hair Spa,879,2,Sara,Cash,Dominique
+2026-08-26,Hair Styling,786,3,Vanessa,Card,Cynthia
+2026-11-14,Hair Styling,688,1,Maria,Card,Aaron
+2026-06-18,Waxing,575,3,Paul,Card,Joshua
+2026-10-31,Haircut,262,2,Christine,UPI,Jeremy
+2025-12-23,Haircut,285,1,David,Cash,Jeffrey
+2026-08-13,Hair Styling,793,2,Elizabeth,UPI,David
+2026-01-23,Waxing,692,2,Tonya,Card,Michael
+2026-11-04,Hair Styling,735,3,John,Cash,Marie
+2026-07-22,Hair Coloring,1212,2,Tara,Cash,Russell
+2026-04-06,Facial,1007,2,Jessica,Card,James
+2026-01-11,Haircut,319,3,Cody,Card,Erika
+2026-04-16,Hair Spa,850,1,Charles,Cash,Stacy
+2026-02-07,Manicure,457,1,Matthew,UPI,Steven
+2026-02-10,Manicure,355,1,Michelle,Card,Barbara
+2026-01-17,Waxing,648,3,Mary,Cash,Daniel
+2026-01-28,Hair Coloring,1273,2,Mitchell,Card,Alexandra
+2026-01-14,Hair Spa,894,3,Jerome,UPI,Jasmine
+2026-03-27,Manicure,407,3,Joanna,Card,Joseph
+2026-03-03,Pedicure,566,2,Paul,UPI,Mackenzie
+2026-06-04,Waxing,686,1,Tammie,Cash,Victoria
+2026-11-05,Hair Coloring,1271,1,Edward,UPI,Michelle
+2026-02-23,Hair Coloring,1245,2,Gary,Card,Bryan
+2026-02-25,Hair Styling,738,1,Walter,Cash,Linda
+2026-01-11,Haircut,265,1,Nancy,UPI,Donald
+2026-02-14,Hair Styling,718,2,Donna,Cash,Brian
+2026-10-18,Waxing,625,2,Jeffery,UPI,Courtney
+2026-09-24,Pedicure,535,1,Shane,Cash,William
+2026-05-06,Facial,1018,3,Juan,Cash,Shawn
+2026-01-16,Facial,1093,2,Sabrina,Card,Courtney
+2026-06-20,Hair Styling,734,3,Eric,Cash,Chad
+2026-08-06,Facial,1050,3,Edwin,Card,Brandon
+2026-07-11,Hair Coloring,1218,2,Heidi,UPI,Robert
+2026-03-28,Hair Coloring,1296,2,Scott,Cash,Paul
+2026-08-29,Hair Styling,718,1,Monica,UPI,Christine
+2026-09-05,Hair Coloring,1277,3,Paul,Card,Kimberly
+2026-09-23,Hair Spa,873,1,Kevin,Cash,Nicholas
+2026-02-11,Pedicure,550,3,Jason,Cash,Nicole
+2026-03-24,Haircut,323,3,Juan,Cash,Elizabeth
+2026-01-03,Pedicure,461,3,Melissa,Card,Frederick
+2026-01-22,Hair Coloring,1184,3,Mark,Cash,Cheryl
+2026-07-25,Hair Coloring,1157,1,Gregory,Card,Jennifer
+2026-05-10,Hair Coloring,1239,2,Melissa,Card,Heather
+2026-11-11,Hair Spa,854,3,Justin,Card,Carlos
+2026-01-14,Pedicure,563,1,Matthew,UPI,Johnny
+2025-12-01,Pedicure,569,1,Anthony,Cash,Linda
+2026-10-17,Pedicure,587,1,Alex,Cash,Janet
+2026-11-13,Hair Styling,748,2,Emma,Cash,Randy
+2026-05-20,Waxing,645,3,James,Card,Tonya
+2026-01-05,Hair Styling,686,1,Taylor,UPI,Andrea
+2026-04-18,Pedicure,472,1,Amanda,UPI,Kyle
+2026-06-09,Haircut,279,1,Jennifer,Cash,Ashley
+2026-03-23,Facial,1033,1,Erin,Card,Stephanie
+2026-07-16,Pedicure,468,1,Gerald,Cash,David
+2026-02-26,Haircut,396,1,William,UPI,Tristan
+2026-08-04,Manicure,477,3,Teresa,Card,James
+2025-12-12,Waxing,693,1,Jesus,Cash,Devin
+2026-11-18,Hair Spa,889,1,Brandon,UPI,Jon
+2026-06-30,Pedicure,502,3,Crystal,Cash,Christopher
+2026-08-07,Waxing,658,1,Joshua,Card,Susan
+2026-04-18,Hair Coloring,1291,3,Bradley,Card,Heather
+2026-07-12,Pedicure,524,2,Laura,UPI,Stephanie
+2026-08-06,Manicure,358,2,Brian,Card,Philip
+2026-05-25,Manicure,494,1,Richard,Card,Mary
+2026-05-26,Waxing,690,2,John,Cash,Christopher
+2026-01-23,Hair Coloring,1176,2,Maria,Card,Omar
+2026-08-16,Pedicure,478,1,Tyler,Card,Diane
+2026-05-17,Hair Spa,885,1,Christine,Cash,Kenneth
+2026-07-18,Facial,1094,3,Jeremy,UPI,Matthew
+2026-11-06,Haircut,294,2,Robert,UPI,Jeffrey
+2026-07-30,Hair Spa,857,2,Charles,UPI,Martin
+2026-01-12,Hair Spa,839,3,Lisa,UPI,Samuel
+2026-02-11,Facial,1090,2,Veronica,Card,Thomas
+2026-07-16,Hair Coloring,1297,1,Erika,UPI,Thomas
+2025-11-29,Haircut,250,3,Erik,Cash,John
+2026-10-19,Manicure,462,1,Shannon,Cash,Melissa
+2026-10-11,Facial,1066,2,James,Card,Mandy
+2026-11-08,Manicure,410,3,Ryan,Cash,Ryan
+2025-12-20,Hair Styling,767,1,Megan,UPI,Ann
+2026-05-14,Manicure,496,1,Douglas,Card,Brian
+2026-01-20,Waxing,598,2,Eric,UPI,James
+2025-12-15,Waxing,550,1,Mitchell,Card,Joshua
+2026-02-23,Facial,952,3,Mary,Cash,Crystal
+2026-03-15,Hair Spa,761,2,Zachary,Card,Ashley
+2026-11-08,Manicure,466,2,Vincent,Card,Gary
+2025-12-20,Hair Styling,709,2,Harold,Cash,Jennifer
+2026-03-17,Haircut,394,1,Veronica,Cash,Raven
+2026-05-17,Pedicure,590,2,Michael,UPI,Angela
+2026-11-10,Pedicure,583,2,Michelle,UPI,Christian
+2026-11-06,Hair Styling,696,1,Bridget,Card,Joshua
+2026-04-06,Hair Coloring,1205,2,Joshua,Card,Denise
+2026-03-14,Hair Spa,858,1,Melanie,UPI,Rodney
+2026-03-19,Hair Styling,682,2,Anne,Cash,Theresa
+2026-07-27,Hair Coloring,1160,1,Ryan,Card,Mindy
+2026-11-08,Waxing,635,3,Tracy,UPI,Connie
+2026-08-18,Haircut,347,1,Patrick,UPI,Brian
+2026-10-07,Waxing,678,1,Benjamin,UPI,Donna
+2026-07-17,Facial,1044,1,Lindsay,Card,Donald
+2025-12-13,Hair Spa,772,1,Sharon,Cash,David
+2026-04-17,Pedicure,532,1,Mark,Cash,Andrew
+2026-06-12,Facial,1059,1,Jacob,UPI,Rhonda
+2026-01-14,Pedicure,453,2,Sarah,Cash,Tammy
+2026-11-17,Haircut,281,2,Anna,UPI,Yesenia
+2026-09-21,Hair Styling,688,2,Cristina,Card,Jay
+2026-09-23,Hair Coloring,1267,3,Wanda,UPI,Reginald
+2026-05-07,Hair Coloring,1161,1,Amy,Card,Angela
+2026-02-26,Manicure,482,2,Christina,Card,Andrea
+2026-08-17,Hair Spa,806,1,Jeremy,UPI,Gilbert
+2026-10-01,Waxing,700,3,Mark,Cash,Jasmine
+2026-08-27,Pedicure,591,2,Claudia,UPI,Tonya
+2026-06-13,Hair Spa,852,2,Robert,Card,Patrick
+2025-11-30,Facial,999,2,Kenneth,Card,Haley
+2026-05-21,Facial,1028,3,Tracey,UPI,Patricia
+2026-09-22,Waxing,601,1,Yesenia,Card,Angelica
+2026-10-12,Haircut,328,2,Joshua,UPI,Kyle
+2026-02-28,Hair Coloring,1200,1,Sean,Cash,Gail
+2026-08-07,Pedicure,581,2,Kimberly,Cash,Christopher
+2026-01-05,Hair Coloring,1166,1,Kathleen,Card,Micheal
+2026-10-22,Facial,1002,2,Deborah,Cash,Heather
+2026-06-15,Facial,992,3,Angela,UPI,Daniel
+2026-07-25,Waxing,700,3,Chelsea,UPI,Erica
+2026-06-19,Hair Spa,867,1,Rachel,UPI,William
+2026-02-16,Hair Styling,742,2,Kelsey,Cash,Andrew
+2026-11-19,Hair Coloring,1200,3,John,Cash,Jason
+2025-12-28,Pedicure,541,2,Christopher,Cash,Robert
+2026-02-24,Facial,1098,2,Donald,Cash,Holly
+2025-12-19,Pedicure,461,2,Antonio,Card,Lindsey
+2026-09-10,Hair Coloring,1227,2,Lonnie,Cash,Rebecca
+2026-10-25,Hair Spa,822,2,Robert,Cash,Jeffrey
+2026-03-17,Waxing,670,2,John,UPI,Brandon
+2026-03-26,Hair Styling,743,3,Kerri,UPI,Daniel
+2026-03-03,Hair Styling,710,1,Melissa,Card,Karen
+2026-05-23,Manicure,350,1,Jackie,UPI,Jenny
+2026-01-02,Pedicure,496,3,Martha,Card,Logan
+2026-08-29,Facial,977,3,Dana,Card,Alan
+2026-03-12,Hair Styling,779,1,Francisco,Card,Randy
+2026-01-24,Facial,1005,3,David,UPI,Mark
+2025-11-28,Hair Spa,860,3,Kevin,Card,Nicole
+2025-11-28,Hair Spa,767,2,Donna,Card,Steven
+2026-05-12,Hair Spa,864,3,Robin,Cash,Jesus
+2026-01-28,Waxing,577,2,Eric,UPI,Robert
+2026-10-05,Haircut,266,3,Christopher,Card,Jeffrey
+2026-02-25,Hair Coloring,1275,1,Michael,Cash,Gregory
+2026-10-30,Pedicure,474,2,Jeremy,UPI,Jacqueline
+2026-08-09,Haircut,358,2,Jennifer,UPI,Debra
+2026-06-16,Manicure,460,2,Michelle,Card,Ashley
+2026-08-09,Waxing,557,1,Ricky,UPI,Jean
+2026-02-22,Hair Coloring,1250,2,Edward,Card,Nicholas
+2026-05-10,Hair Styling,708,1,Kristen,Card,Brian
+2026-09-11,Pedicure,570,1,Matthew,Cash,Jeremy
+2026-01-25,Facial,970,2,John,Card,Erica
+2026-09-19,Waxing,661,2,Anthony,UPI,Mary
+2026-10-05,Facial,1011,2,Sherry,UPI,Christopher
+2025-12-17,Hair Styling,704,1,Ashley,UPI,Kristen
+2025-12-22,Hair Spa,780,1,Robert,UPI,Charles
+2026-10-14,Facial,1015,3,Carrie,UPI,Stephanie
+2025-12-09,Facial,1067,1,Corey,Card,Cynthia
+2026-05-16,Hair Styling,711,1,Sarah,Card,Patricia
+2026-06-21,Waxing,685,2,Eric,UPI,Tiffany
+2026-06-12,Pedicure,493,1,Casey,Card,Michael
+2026-01-18,Hair Coloring,1267,3,Jesse,Cash,Tammy
+2026-06-29,Manicure,462,3,Christine,Cash,Stacy
+2026-02-06,Hair Coloring,1291,2,Jared,Cash,Todd
+2026-04-04,Facial,1088,3,Jill,Cash,Nichole
+2026-06-06,Hair Spa,752,1,Brooke,Card,Daniel
+2026-03-16,Hair Coloring,1159,1,Nancy,UPI,Veronica
+2026-07-13,Hair Coloring,1279,1,Jennifer,Card,Victoria
+2026-02-11,Manicure,414,3,Catherine,Cash,Sarah
+2026-07-09,Haircut,266,1,Megan,UPI,Kenneth
+2026-10-23,Waxing,587,3,Christopher,UPI,David
+2026-06-26,Facial,1044,1,Kyle,Cash,Colleen
+2026-10-24,Facial,1027,1,Vickie,UPI,Jennifer
+2026-10-17,Haircut,325,3,Alexandra,UPI,Jason
+2025-12-19,Haircut,289,2,Marcus,Cash,Patricia
+2026-09-19,Hair Styling,660,1,Mary,Cash,Jessica
+2026-01-22,Facial,1009,2,Lauren,UPI,Thomas
+2026-06-20,Pedicure,454,3,Rebecca,UPI,Janet
+2026-02-17,Facial,1011,1,James,Cash,Kristina
+2026-03-28,Hair Coloring,1238,2,Joan,UPI,Linda
+2026-04-10,Hair Styling,663,3,Stephanie,Cash,Jose
+2026-04-01,Facial,1046,3,Brian,UPI,Carl
+2026-02-22,Waxing,694,1,Chris,UPI,Regina
+2026-01-13,Waxing,602,3,Brian,UPI,Lori
+2026-10-17,Hair Spa,883,3,Megan,UPI,Kelli
+2026-04-07,Hair Spa,791,3,Chad,UPI,Kevin
+2026-09-13,Pedicure,482,2,Jessica,UPI,Maria
+2026-04-17,Hair Spa,787,1,Sarah,Cash,Nicole
+2026-05-17,Pedicure,482,2,Howard,Card,Thomas
+2026-08-04,Hair Coloring,1159,1,Shawn,UPI,Kara
+2026-03-16,Hair Coloring,1246,2,Helen,Card,Ariana
+2026-08-18,Pedicure,496,1,Brooke,UPI,Vanessa
+2026-01-14,Pedicure,585,1,Gabrielle,Cash,Isaac
+2025-12-17,Waxing,617,1,Shane,Card,Joshua
+2026-08-27,Hair Spa,844,3,Joann,UPI,Tracey
+2026-01-11,Manicure,385,2,Beth,UPI,Angela
+2026-03-13,Hair Spa,818,3,John,Card,Tyler
+2026-04-13,Hair Coloring,1253,2,Kimberly,Card,Luis
+2026-07-23,Hair Styling,672,3,Brittany,Card,Robert
+2026-09-16,Facial,1056,2,Carl,Cash,James
+2026-10-24,Hair Styling,760,3,Kayla,Cash,Joseph
+2026-01-26,Hair Styling,686,3,Mitchell,Card,Carolyn
+2025-12-24,Haircut,341,3,Stephen,Card,Heather
+2026-02-10,Haircut,300,1,Tamara,Card,Abigail
+2026-09-28,Hair Styling,690,2,Alexis,UPI,Mark
+2026-11-24,Waxing,550,2,Christian,Cash,Christine
+2026-10-13,Pedicure,539,2,Michelle,Card,John
+2026-05-03,Waxing,606,1,Alexis,UPI,Michael
+2026-11-09,Facial,1004,3,Richard,UPI,Tammy
+2026-08-03,Pedicure,502,1,Teresa,Card,Megan
+2026-04-06,Manicure,406,1,Carl,Card,Christopher
+2026-07-26,Haircut,284,3,Samantha,Cash,Jason
+2026-10-02,Hair Coloring,1224,2,Michael,Card,Andrew
+2026-06-08,Waxing,640,1,William,UPI,Evan
+2026-03-09,Hair Spa,857,3,Sherry,UPI,Joshua
+2026-01-21,Facial,974,3,Tamara,Card,Adam
+2026-04-25,Pedicure,537,1,Carlos,Cash,Gregory
+2026-11-27,Pedicure,512,3,Wendy,Card,Danny
+2026-05-22,Hair Coloring,1263,1,Taylor,Cash,Jodi
+2026-11-04,Waxing,630,1,Michael,Cash,Amanda
+2026-10-09,Manicure,467,2,Natalie,UPI,Cassandra
+2026-11-14,Pedicure,553,1,Briana,UPI,Tina
+2026-07-31,Haircut,390,2,Felicia,UPI,Nicole
+2026-06-07,Hair Spa,872,3,Scott,Card,Timothy
+2026-04-11,Hair Styling,678,1,Jennifer,Cash,Ronnie
+2026-05-11,Pedicure,479,3,Julie,Card,Stephanie
+2026-02-27,Haircut,327,3,Jackson,UPI,Judy
+2026-04-17,Hair Coloring,1262,2,Randy,Card,Katherine
+2026-05-17,Facial,1012,1,Anthony,Cash,Mary
+2026-04-17,Waxing,652,3,Kathleen,Card,Samantha
+2026-03-01,Hair Coloring,1259,2,Jordan,Cash,Amanda
+2026-01-19,Waxing,604,2,Kenneth,UPI,Rachael
+2026-04-15,Pedicure,457,1,David,Cash,Yolanda
+2026-08-23,Waxing,616,3,Anna,UPI,Nathan
+2026-03-12,Waxing,621,2,Kristopher,Cash,Lisa
+2026-03-04,Waxing,616,3,Raymond,Cash,Jeanette
+2026-04-01,Manicure,357,2,Jose,UPI,Michelle
+2026-08-15,Hair Styling,737,2,Carolyn,Card,Catherine
+2026-08-02,Hair Spa,893,1,David,Card,Hannah
+2026-11-08,Pedicure,591,3,Daniel,UPI,Thomas
+2026-09-24,Hair Styling,656,2,Barbara,UPI,Justin
+2025-12-16,Haircut,400,1,Alan,UPI,Jose
+2026-01-28,Hair Styling,774,3,Melissa,Cash,Rebecca
+2026-08-31,Manicure,431,2,Johnny,Cash,Nicholas
+2025-12-26,Waxing,697,3,Michael,Card,Wendy
+2026-09-06,Waxing,679,3,Stephen,UPI,Monica
+2026-02-15,Waxing,689,1,Michael,Cash,Valerie
+2026-03-01,Facial,1086,2,Troy,Cash,Tammy
+2026-07-10,Manicure,448,2,Lance,Card,Tyler
+2026-06-28,Manicure,373,1,Todd,Card,William
+2026-06-28,Facial,1069,3,Tiffany,Card,Lydia
+2026-04-03,Waxing,677,1,Janice,Card,Lorraine
+2026-01-15,Hair Spa,763,1,Katherine,Card,Stephen
+2026-08-18,Pedicure,474,3,Michelle,Cash,Nicole
+2026-05-01,Facial,971,3,Alejandra,Card,Brittany
+2026-03-02,Manicure,378,1,Melissa,Card,Scott
+2026-11-01,Waxing,586,3,Jenny,Card,Andrew
+2026-04-05,Hair Coloring,1277,1,Molly,Card,Aaron
+2026-08-09,Manicure,390,2,Drew,Card,Cameron
+2026-04-24,Haircut,371,3,Brandon,Cash,Manuel
+2026-05-08,Hair Coloring,1235,1,Donald,UPI,Diana
+2026-05-16,Haircut,280,2,Elizabeth,UPI,Emily
+2026-05-03,Hair Styling,747,1,Kimberly,Cash,Jason
+2026-06-10,Pedicure,587,1,Angela,Cash,Kaitlin
+2025-12-29,Hair Coloring,1271,2,Jennifer,Card,Stephen
+2026-02-19,Manicure,403,3,Wesley,Cash,Robert
+2026-01-03,Hair Spa,785,3,Jonathan,Card,Teresa
+2026-09-29,Pedicure,598,3,Lori,UPI,Brian
+2026-06-25,Hair Styling,762,3,Richard,UPI,Diane
+2026-03-03,Hair Styling,703,2,David,UPI,Ashley
+2025-12-20,Waxing,699,1,Troy,Cash,Emily
+2026-07-28,Hair Coloring,1185,3,Bryan,UPI,Jason
+2025-11-29,Hair Spa,830,2,Samantha,UPI,Lori
+2026-04-25,Pedicure,522,1,Patrick,Cash,Valerie
+2026-11-10,Haircut,310,3,Ashley,Card,Christine
+2026-04-06,Haircut,288,3,Diana,UPI,Mary
+2026-05-01,Hair Coloring,1257,3,Nicholas,Card,Joseph
+2026-09-08,Facial,1047,3,Amber,Cash,Hannah
+2026-09-08,Manicure,398,1,Mary,Cash,Carolyn
+2026-05-19,Hair Coloring,1206,3,Jeremy,Cash,Hunter
+2026-11-24,Waxing,561,2,William,UPI,Michael
+2025-12-24,Hair Styling,798,1,Yolanda,UPI,Walter
+2026-02-08,Pedicure,567,2,Theresa,Cash,Kimberly
+2025-12-17,Hair Coloring,1238,3,Aaron,UPI,John
+2025-12-05,Hair Coloring,1258,2,Stephanie,UPI,Christina
+2026-06-03,Hair Styling,659,3,Melissa,Cash,Alexander
+2026-01-12,Waxing,575,1,Christopher,Card,Nancy
+2026-09-07,Hair Coloring,1284,2,Carmen,UPI,Ruben
+2025-12-07,Pedicure,456,1,Megan,UPI,Julie
+2026-08-30,Hair Styling,721,2,Maureen,UPI,Sharon
+2026-03-31,Waxing,631,3,Kara,Card,Scott
+2026-03-06,Manicure,495,3,Richard,Card,Kathleen
+2025-12-07,Waxing,566,2,Ashley,UPI,Lucas
+2026-01-14,Hair Styling,757,1,Christy,Card,Jared
+2026-03-09,Hair Spa,786,3,Toni,Card,Steven
+2026-10-10,Waxing,657,3,Anthony,UPI,Deborah
+2026-01-19,Hair Styling,653,1,Katherine,Card,Gabriel
+2025-12-04,Haircut,390,2,Angela,Cash,Johnathan
+2026-04-24,Hair Styling,757,2,Courtney,Card,Robert
+2026-03-16,Waxing,583,2,Heidi,UPI,Megan
+2026-01-05,Waxing,562,1,Blake,Card,Phillip
+2025-12-15,Hair Styling,745,3,Alejandro,UPI,Melanie
+2026-07-05,Waxing,595,1,Joseph,Card,Brittany
+2026-08-08,Haircut,311,1,Jeffery,Cash,Christopher
+2026-10-18,Hair Styling,770,2,Craig,Card,Scott
+2026-03-08,Haircut,352,1,Luis,Cash,Lindsay
+2026-08-21,Facial,952,1,Jenny,Card,Stephanie
+2026-08-18,Hair Styling,717,2,Meghan,Card,Shawn
+2026-06-06,Pedicure,522,3,Andrew,Cash,Craig
+2026-07-04,Haircut,337,3,Desiree,Card,Amy
+2026-09-01,Pedicure,510,1,Brenda,UPI,Dillon
+2026-01-13,Manicure,388,3,Eileen,Card,Sarah
+2025-12-23,Hair Styling,660,2,Willie,Cash,Rachael
+2026-09-25,Hair Coloring,1201,3,Neil,Cash,Rebecca
+2026-10-08,Waxing,603,1,Jennifer,UPI,Patricia
+2026-04-13,Pedicure,559,2,Ellen,UPI,Timothy
+2026-01-14,Hair Coloring,1206,2,Leslie,Cash,Emily
+2026-02-11,Haircut,252,2,Jason,Cash,Deborah
+2026-09-14,Pedicure,503,3,Daniel,UPI,Crystal
+2026-08-11,Haircut,258,3,Laura,Card,Timothy
+2026-08-21,Haircut,310,3,Stacey,Card,Jonathan
+2026-06-22,Hair Spa,831,2,Maureen,Cash,Jessica
+2026-09-25,Hair Styling,652,3,Betty,Card,Kelly
+2026-06-24,Pedicure,569,1,James,UPI,Jason
+2026-06-14,Haircut,322,2,Lucas,Cash,Willie
+2026-03-08,Hair Coloring,1160,1,Johnny,UPI,Lauren
+2026-07-08,Hair Spa,778,1,Mathew,UPI,Mary
+2026-06-10,Haircut,325,2,Debbie,Cash,Tamara
+2026-01-30,Waxing,589,1,Olivia,Cash,Heather
+2026-03-15,Hair Spa,873,3,Kelsey,Card,Anthony
+2026-02-23,Hair Styling,782,2,Melanie,Card,Rebekah
+2026-07-11,Facial,986,1,Tammy,Cash,Brooke
+2026-06-12,Pedicure,530,2,Mary,Cash,George
+2026-05-02,Hair Styling,711,1,Tammy,UPI,Robert
+2026-06-27,Hair Coloring,1216,2,Stephen,UPI,Amanda
+2026-01-26,Pedicure,482,2,William,UPI,Michael
+2026-01-21,Hair Styling,741,1,Elizabeth,UPI,Lauren
+2026-01-18,Hair Spa,797,1,Matthew,Cash,Eddie
+2026-06-13,Hair Spa,794,1,Rebecca,Cash,Elizabeth
+2026-08-10,Hair Coloring,1249,3,Carrie,UPI,Erica
+2026-10-13,Facial,956,1,Cole,UPI,Albert
+2026-04-10,Pedicure,507,1,Molly,UPI,Roberto
+2026-08-16,Waxing,572,2,Matthew,Card,April
+2026-08-02,Hair Styling,756,1,Alexandra,Card,Tiffany
+2026-10-17,Waxing,631,2,Elizabeth,Card,Laura
+2025-12-13,Pedicure,461,3,Amanda,Card,Michelle
+2026-10-11,Hair Styling,662,2,William,UPI,Karla
+2025-11-27,Haircut,266,3,Jessica,Card,John
+2026-10-05,Manicure,437,1,Gabriela,UPI,Kristina
+2026-01-16,Hair Styling,719,3,Walter,Card,Robert
+2025-12-16,Waxing,623,1,Steve,Card,Jonathan
+2026-05-25,Waxing,609,3,Walter,Card,Whitney
+2026-09-06,Pedicure,471,2,Ronald,UPI,Joshua
+2026-02-10,Hair Styling,666,2,Sarah,Cash,Robert
+2026-09-06,Hair Coloring,1267,1,Jason,Card,Angela
+2026-11-25,Hair Coloring,1269,3,Jack,Card,William
+2026-07-26,Hair Coloring,1163,3,Margaret,Cash,Jacqueline
+2026-02-25,Manicure,474,3,Richard,Cash,Ronald
+2026-05-18,Hair Spa,782,2,Brittany,UPI,Patrick
+2026-02-06,Waxing,607,3,Steven,Card,Jacqueline
+2026-11-19,Hair Coloring,1178,1,David,UPI,James
+2026-10-01,Pedicure,488,3,Caroline,UPI,Courtney
+2026-11-20,Pedicure,524,2,Bill,UPI,Kathleen
+2026-08-19,Facial,1033,2,Rebecca,UPI,Nicholas
+2026-08-11,Hair Spa,830,2,Alicia,Cash,Joe
+2026-03-11,Pedicure,496,1,Elizabeth,UPI,Lisa
+2026-06-04,Manicure,355,3,Christopher,Cash,Jordan
+2026-09-23,Pedicure,580,3,Brittney,Cash,Reginald
+2026-09-01,Hair Coloring,1273,2,Stephen,UPI,Daniel
+2026-05-09,Hair Coloring,1213,1,Jill,Cash,Bridget
+2026-06-11,Hair Styling,661,2,Ronald,UPI,James
+2026-05-06,Manicure,376,2,Betty,Cash,Michael
+2026-03-21,Haircut,342,1,Thomas,UPI,Morgan
+2026-08-29,Hair Spa,799,3,Jeffery,UPI,Alex
+2026-08-24,Pedicure,473,2,George,UPI,Ronald
+2026-03-12,Manicure,395,3,Charlene,Cash,Joseph
+2025-12-15,Facial,966,2,Christina,Cash,Justin
+2025-12-20,Facial,1012,2,Carmen,Card,James
+2025-12-19,Pedicure,566,2,Samantha,UPI,Greg
+2026-11-09,Hair Styling,721,1,Brian,Card,Barbara
+2026-09-25,Facial,1013,2,Rick,Card,Jeffery
+2026-02-24,Waxing,644,2,Robert,UPI,Jonathan
+2026-11-26,Pedicure,482,2,Paul,Cash,Brittany
+2026-05-07,Hair Styling,660,2,Jasmine,UPI,John
+2026-07-10,Hair Styling,690,1,Michael,Cash,Clifford
+2026-08-26,Facial,1029,2,Ann,Card,Seth
+2026-01-14,Manicure,497,1,Karen,Card,Jason
+2026-08-01,Hair Styling,746,2,Brett,Cash,Alicia
+2026-08-29,Haircut,326,2,James,Card,Jennifer
+2026-05-11,Waxing,652,2,Kimberly,Card,Paul
+2026-03-04,Hair Coloring,1292,2,Destiny,Card,Dan
+2026-09-21,Waxing,598,3,Nicole,Cash,Anthony
+2026-10-09,Hair Spa,872,2,Alexander,Cash,Tiffany
+2026-01-14,Facial,1022,3,Crystal,UPI,William
+2026-08-11,Hair Styling,690,2,Jason,Card,Margaret
+2026-04-12,Manicure,411,2,Victoria,UPI,Brad
+2026-07-09,Hair Spa,876,3,James,UPI,Gerald
+2025-12-02,Manicure,481,2,Keith,Card,Lisa
+2026-08-29,Facial,1076,3,Colleen,UPI,Alan
+2026-02-20,Haircut,355,2,Brian,UPI,Martin
+2026-04-24,Hair Coloring,1161,3,Beth,Cash,Jacqueline
+2026-09-21,Haircut,294,3,Anthony,Card,Derek
+2026-05-24,Hair Spa,804,2,Hailey,Cash,Melissa
+2026-05-09,Hair Styling,768,1,Lori,UPI,Tracy
+2026-01-15,Hair Styling,700,2,Eric,Card,Audrey
+2026-03-29,Hair Coloring,1299,1,Roberta,Cash,Cynthia
+2025-12-30,Hair Spa,880,2,Amy,UPI,Timothy
+2026-08-29,Hair Spa,842,2,Thomas,UPI,Jeffery
+2026-03-29,Waxing,646,3,Jennifer,Cash,Michael
+2026-04-15,Facial,973,1,Cassie,Card,Cynthia
+2026-11-21,Manicure,399,1,Eric,UPI,Tom
+2026-04-06,Hair Styling,754,2,Regina,Cash,Patricia
+2026-09-15,Hair Coloring,1215,3,Robert,Card,Kevin
+2026-05-10,Manicure,355,3,Christopher,Card,Katherine
+2026-05-13,Hair Spa,864,2,Anthony,Card,Alex
+2026-04-20,Pedicure,461,3,Amanda,Cash,Jennifer
+2026-05-09,Hair Coloring,1189,1,Angela,UPI,Jorge
+2025-12-09,Haircut,348,2,Jonathan,Card,Jessica
+2026-10-23,Waxing,591,2,Shannon,Card,Pamela
+2026-05-23,Hair Coloring,1268,1,Louis,Cash,William
+2026-07-18,Facial,990,2,Amber,Card,Kathryn
+2026-03-29,Manicure,474,3,Hannah,Card,Rebecca
+2026-06-03,Hair Styling,733,2,Carla,UPI,Richard
+2026-09-10,Facial,1094,3,Robert,Cash,Luis
+2026-01-06,Haircut,277,2,Christopher,UPI,Sue
+2026-08-02,Pedicure,454,3,Elizabeth,Cash,Tonya
+2026-02-03,Hair Styling,694,3,Hannah,UPI,Desiree
+2026-10-11,Waxing,688,2,Renee,UPI,Lauren
+2026-07-01,Facial,963,2,Clinton,Cash,Jason
+2026-06-09,Hair Coloring,1225,2,Renee,Cash,Suzanne
+2026-07-09,Haircut,382,3,Steven,Cash,Candace
+2026-04-04,Haircut,313,2,Christian,Cash,Jennifer
+2025-12-23,Hair Spa,798,1,Joy,UPI,Sherry
+2026-01-29,Waxing,683,3,Ryan,Cash,Shannon
+2026-02-18,Manicure,463,2,Omar,Card,Tina
+2026-02-17,Haircut,286,2,Vanessa,Cash,Tiffany
+2026-05-29,Haircut,368,3,Amanda,Card,Sarah
+2026-09-22,Pedicure,508,1,Catherine,Cash,Craig
+2026-09-17,Haircut,261,2,James,Cash,Theresa
+2026-03-22,Hair Coloring,1192,2,Jacob,Card,Melanie
+2026-03-28,Haircut,299,1,Jamie,Cash,Suzanne
+2026-07-01,Waxing,700,2,Lisa,UPI,Carlos
+2026-09-27,Hair Styling,775,1,Stephen,Card,Renee
+2026-11-17,Hair Coloring,1273,3,Dean,Card,Tiffany
+2026-03-17,Pedicure,578,3,Jennifer,Cash,Paige
+2026-08-03,Hair Styling,751,1,Justin,UPI,Julie
+2026-08-26,Facial,983,1,Rachel,UPI,Marcus
+2026-08-31,Waxing,663,2,Rebecca,Cash,Raymond
+2026-03-08,Hair Coloring,1285,3,Elizabeth,Cash,Alan
+2026-11-08,Manicure,421,1,Christina,Card,Cynthia
+2026-05-19,Manicure,382,1,Diane,UPI,Benjamin
+2026-03-28,Waxing,691,1,Karen,Cash,Stephanie
+2026-05-13,Haircut,339,2,David,Card,Mary
+2026-09-24,Hair Coloring,1212,1,Michelle,Cash,Justin
+2026-05-17,Haircut,338,1,Robert,Cash,Christine
+2026-04-11,Pedicure,526,3,Brenda,Cash,Nicole
+2026-09-22,Hair Spa,817,2,Blake,Cash,Alice
+2026-06-19,Facial,1081,2,Melissa,UPI,Debra
+2026-01-23,Facial,1031,1,Mary,Cash,Erik
+2026-05-29,Waxing,632,1,Todd,UPI,Gina
+2025-12-27,Haircut,337,2,Cheryl,Card,Shawn
+2026-06-05,Waxing,638,1,Gregory,UPI,Angela
+2026-05-24,Haircut,325,2,Robert,UPI,Jenna
+2026-04-17,Waxing,698,3,Robert,Cash,Sydney
+2026-06-03,Haircut,298,1,Sandra,UPI,Jason
+2026-03-16,Manicure,451,2,Kelsey,UPI,Jason
+2026-06-17,Hair Spa,859,2,Eric,Card,Taylor
+2026-02-07,Hair Coloring,1158,3,Jeanne,Cash,Joseph
+2026-06-01,Hair Coloring,1221,2,Kelsey,Card,Mary
+2026-05-17,Manicure,466,1,Alicia,Card,Dylan
+2026-06-13,Haircut,261,1,Theresa,Card,Samantha
+2026-06-29,Hair Styling,686,3,Deborah,UPI,Stephanie
+2026-04-23,Hair Spa,836,2,Jessica,Card,Juan
+2026-10-19,Hair Coloring,1257,3,Thomas,UPI,Mary
+2026-02-10,Pedicure,470,3,Gabriel,UPI,Cindy
+2026-03-18,Waxing,629,3,Joseph,Cash,Adam
+2026-01-25,Manicure,492,1,Michael,UPI,Erica
+2026-08-22,Hair Spa,764,1,Patrick,Cash,Raymond
+2026-07-30,Facial,968,2,Sandra,Card,Jake
+2026-01-19,Pedicure,566,2,Nicholas,UPI,Dylan
+2026-10-03,Pedicure,484,2,Mariah,Card,Angelica
+2026-04-07,Hair Coloring,1151,1,James,Cash,Joseph
+2026-10-29,Manicure,439,1,Sarah,Card,David
+2026-09-16,Hair Spa,756,3,Mallory,Card,Alexis
+2026-06-19,Waxing,690,3,Christian,UPI,Roy
+2026-04-04,Waxing,605,1,Lance,Card,Sharon
+2026-10-10,Pedicure,491,2,Ryan,UPI,Adam
+2025-12-26,Facial,1078,1,Carolyn,Card,Omar
+2026-02-15,Waxing,672,1,Amber,UPI,Elizabeth
+2026-05-06,Facial,1067,1,Ashley,Card,Matthew
+2026-04-20,Manicure,486,2,Brandon,Cash,Curtis
+2025-12-23,Waxing,559,2,Kathleen,Cash,Susan
+2026-03-13,Pedicure,521,1,Barbara,Card,Jerome
+2026-06-28,Hair Spa,786,2,Carlos,UPI,Michelle
+2026-11-08,Manicure,409,3,Brandy,Card,Derrick
+2026-02-14,Haircut,395,3,Nicole,Card,Travis
+2026-01-15,Haircut,318,3,Marie,Cash,Joseph
+2026-03-13,Hair Spa,857,2,Kayla,Cash,Christy
+2026-02-22,Waxing,698,1,Katherine,Card,Cynthia
+2026-04-02,Hair Styling,686,3,Jerome,UPI,Brandon
+2026-09-14,Manicure,360,2,Kenneth,Cash,Rose
+2025-12-20,Facial,1026,1,Crystal,Cash,Lisa
+2026-10-05,Facial,951,3,George,UPI,Nicole
+2026-09-05,Pedicure,595,3,Natalie,Card,Kenneth
+2026-01-30,Facial,1074,3,Gregory,Cash,Jenny
+2026-03-31,Haircut,273,2,Linda,UPI,Olivia
+2026-10-23,Manicure,451,2,Molly,UPI,Julie
+2026-09-10,Pedicure,485,1,Randy,Cash,Ashley
+2026-01-11,Manicure,480,1,Douglas,Cash,Aaron
+2026-02-18,Hair Spa,819,1,Luke,UPI,Keith
+2026-05-12,Manicure,362,1,Stephanie,Card,Jennifer
+2026-02-11,Manicure,354,3,Todd,Cash,Sierra
+2026-07-08,Hair Styling,699,3,Russell,Card,Kimberly
+2026-08-29,Manicure,474,2,Kristina,UPI,Alison
+2026-10-04,Facial,1019,2,Catherine,UPI,Kenneth
+2026-02-14,Manicure,351,2,Traci,Cash,Jason
+2026-04-24,Hair Spa,847,3,Roger,Card,Alexander
+2026-08-01,Manicure,357,2,Paul,Card,Calvin
+2026-01-18,Manicure,426,1,Jason,UPI,Clayton
+2026-01-29,Waxing,604,2,Danielle,Card,Taylor
+2026-06-22,Facial,1070,3,Angela,Cash,Denise
+2025-12-05,Hair Styling,789,3,Courtney,Card,Omar
+2025-12-27,Pedicure,472,3,Daniel,Card,Cody
+2026-04-06,Pedicure,553,1,Christopher,Cash,Julie
+2026-08-15,Facial,1098,2,Joseph,Card,Shannon
+2026-04-16,Hair Coloring,1181,1,Amber,Cash,Jamie
+2026-05-21,Hair Styling,687,2,Sara,Cash,John
+2025-11-27,Facial,985,1,Sarah,UPI,Ryan
+2026-04-27,Hair Coloring,1215,1,Sheryl,Cash,Christina
+2026-06-21,Hair Coloring,1224,3,Jenna,Card,James
+2026-01-22,Waxing,604,2,Kaitlyn,UPI,Lori
+2026-02-14,Facial,1092,2,Joshua,Cash,Mary
+2026-11-12,Manicure,361,3,Michael,Cash,Debra
+2026-01-09,Hair Coloring,1231,1,Jillian,UPI,Eric
+2026-02-19,Facial,1083,3,Stanley,UPI,Benjamin
+2026-05-13,Manicure,363,1,Toni,UPI,Monique
+2026-06-23,Pedicure,515,3,Samantha,Card,Joshua
+2026-05-07,Hair Spa,769,2,Lisa,Card,Nancy
+2025-12-01,Haircut,274,1,Valerie,Card,Peter
+2026-05-20,Haircut,344,2,Kimberly,Cash,Melody
+2026-10-31,Facial,1029,2,Natalie,Card,Jackson
+2026-04-20,Pedicure,580,3,Andrew,Cash,Amanda
+2026-01-06,Facial,974,1,Martha,Cash,Melissa
+2026-09-08,Hair Coloring,1285,1,Sean,Card,Jennifer
+2026-06-16,Manicure,374,3,Kevin,Cash,Zachary
+2026-05-28,Manicure,361,1,Bethany,UPI,Shelby
+2026-11-13,Facial,969,2,Ashley,Cash,Roberta
+2026-03-24,Manicure,483,1,Travis,UPI,Ashley
+2026-08-05,Facial,1079,3,Joseph,UPI,Stephanie
+2026-09-06,Waxing,554,3,Kevin,Card,Kelsey
+2026-06-30,Hair Coloring,1238,2,Kelsey,Card,Lori
+2026-03-28,Hair Spa,805,3,Christina,Cash,Eric
+2026-05-07,Waxing,632,1,Andrew,UPI,Laura
+2026-10-02,Pedicure,522,2,Brittney,Card,Sean
+2026-10-27,Hair Spa,756,1,Dale,UPI,Traci
+2026-02-25,Hair Styling,666,1,Shannon,UPI,Jesus
+2026-07-18,Manicure,401,1,Debra,Card,Anthony
