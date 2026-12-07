@@ -1,103 +1,148 @@
-# Salon Transaction EDA
+# Salon Transaction EDA & SQL Business Analysis
 
 ## Project Overview
-This project analyses salon transaction data using Python. It explores service revenue, monthly revenue trends, and the relationship between service prices and quantities.
+
+This project analyses salon transaction data using Python, Pandas and SQLite. It focuses on understanding salon business performance through data cleaning, exploratory data analysis (EDA), SQL queries and automated reporting.
+
+The project provides insights into service revenue, monthly revenue trends, average service prices and pricing patterns.
 
 ## Dataset
+
 - 650 salon transactions
 - 8 salon services
-- Customer names, payment methods, and stylists
-- Transaction dates, prices, and quantities
+- Customer names
+- Payment methods
+- Stylist information
+- Transaction dates, prices and quantities
 
 ## Tools and Technologies
+
 - Python
 - Pandas
 - NumPy
+- SQLite
+- SQL
 - Matplotlib
 - Seaborn
 - Jupyter Notebook
 - Pytest
 
 ## Project Structure
-- `data/` – Salon transaction CSV dataset
-- `scripts/` – Data generation script
-- `notebooks/` – Exploratory data analysis notebook
-- `tests/` – Automated tests
 
-## Visualisations
-1. Total revenue by salon service
-2. Monthly salon revenue trend
-3. Service price vs quantity
-
-## Testing
-Run the following command to test the dataset:
-
-```bash
-python -m pytest -v
+```text
+Salon-Transaction-EDA/
+│
+├── data/
+│   ├── salon_transactions.csv
+│   └── salon.db
+│
+├── notebooks/
+│   └── salon_eda.ipynb
+│
+├── scripts/
+│   ├── generate_data.py
+│   ├── build_database.py
+│   └── generate_report.py
+│
+├── sql/
+│   └── queries.sql
+│
+├── reports/
+│   └── pricing_insights_report.md
+│
+├── tests/
+│   └── test_queries.py
+│
+├── requirements.txt
+└── README.md
 ```
 
-All 2 tests passed successfully.
+## Exploratory Data Analysis (EDA)
 
-## How to Run
-1. Install the required packages using `pip install -r requirements.txt`.
-2. Generate the dataset using `python scripts/generate_data.py`.
-3. Open `notebooks/salon_eda.ipynb` in Jupyter or VS Code.
-4. Run the notebook cells to explore the data.
+The dataset was loaded and cleaned using Pandas.
 
-## Author
-Moses Nime
+Three visualisations were created:
+
+1. Total revenue by salon service.
+2. Monthly salon revenue trends.
+3. Relationship between service price and quantity.
 
 ## SQL Business Analysis – Pricing Insights
 
-This project uses SQLite and Python to analyse salon transaction data and generate a pricing insights report.
+The project uses SQLite to store and analyse salon transactions.
 
-### Features
-- Stores salon transactions in an SQLite database.
-- Identifies the top-grossing salon services.
-- Calculates average prices for each service.
-- Analyses monthly revenue.
-- Compares average prices and quantities using a simple price-and-quantity proxy.
-- Generates a Markdown report.
-- Includes automated SQL query tests using pytest.
+Four SQL business questions were explored:
 
-### Project Files
-- `sql/queries.sql` – Contains the four SQL queries.
-- `scripts/build_database.py` – Creates the SQLite database from the CSV file.
-- `scripts/generate_report.py` – Runs the SQL queries and generates the report.
-- `data/salon.db` – SQLite database.
-- `reports/pricing_insights_report.md` – Generated pricing insights report.
-- `tests/test_queries.py` – Tests SQL query results.
+1. Which salon services generate the highest revenue?
+2. What is the average price of each service?
+3. How does revenue change month by month?
+4. What is the relationship between service prices and quantities using a simple pricing proxy?
 
-### How to Run
+## Python Reporting
 
-**1. Install dependencies:**
+A Python script was developed to execute the SQL queries and automatically generate a Markdown report containing the business analysis results.
+
+The generated report is saved in:
+
+`reports/pricing_insights_report.md`
+
+## How to Run the Project
+
+Follow these steps to recreate the project from scratch.
+
+### Step 1: Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-**2. Create the SQLite database:**
+### Step 2: Generate the Dataset
+
+```bash
+python scripts/generate_data.py
+```
+
+### Step 3: Create the SQLite Database
 
 ```bash
 python scripts/build_database.py
 ```
 
-**3. Generate the pricing insights report:**
+### Step 4: Generate the Pricing Insights Report
 
 ```bash
 python scripts/generate_report.py
 ```
 
-**4. Run the tests:**
+### Step 5: Run Automated Tests
 
 ```bash
 python -m pytest -v
 ```
 
-### Test Results
-All three SQL query tests passed successfully.
+### Step 6: Explore the EDA Notebook
 
-### Report
-The generated report is available at:
+Open `notebooks/salon_eda.ipynb` using Jupyter Notebook or VS Code and run the notebook cells to explore the dataset and visualisations.
 
-`reports/pricing_insights_report.md`
+## Testing
+
+Automated tests using Pytest were included to check the SQL query results and project functionality.
+
+Run the tests using:
+
+```bash
+python -m pytest -v
+```
+
+## Key Outcomes
+
+- Successfully created and analysed a salon transaction dataset.
+- Performed data cleaning and exploratory analysis.
+- Created an SQLite database containing salon transactions.
+- Developed SQL queries to answer important business questions.
+- Generated an automated Markdown pricing insights report.
+- Added automated tests to check query correctness.
+
+## Author
+
+**Moses Nime**
