@@ -1,3 +1,5 @@
+
+-- name: top_grossing_services
 -- 1. Top-grossing salon services
 SELECT
     service,
@@ -6,7 +8,7 @@ FROM transactions
 GROUP BY service
 ORDER BY total_revenue DESC;
 
-
+-- name: average_prices
 -- 2. Average price per service
 SELECT
     service,
@@ -15,7 +17,7 @@ FROM transactions
 GROUP BY service
 ORDER BY average_price DESC;
 
-
+-- name: monthly_revenue
 -- 3. Monthly revenue
 SELECT
     strftime('%Y-%m', date) AS month,
@@ -24,7 +26,7 @@ FROM transactions
 GROUP BY month
 ORDER BY month;
 
-
+-- name: pricing_proxy
 -- 4. Simple price-elasticity proxy
 SELECT
     service,
