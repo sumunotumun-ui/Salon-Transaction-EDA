@@ -46,3 +46,58 @@ All 2 tests passed successfully.
 
 ## Author
 Moses Nime
+
+## SQL Business Analysis – Pricing Insights
+
+This project uses SQLite and Python to analyse salon transaction data and generate a pricing insights report.
+
+### Features
+- Stores salon transactions in an SQLite database.
+- Identifies the top-grossing salon services.
+- Calculates average prices for each service.
+- Analyses monthly revenue.
+- Compares average prices and quantities using a simple price-and-quantity proxy.
+- Generates a Markdown report.
+- Includes automated SQL query tests using pytest.
+
+### Project Files
+- `sql/queries.sql` – Contains the four SQL queries.
+- `scripts/build_database.py` – Creates the SQLite database from the CSV file.
+- `scripts/generate_report.py` – Runs the SQL queries and generates the report.
+- `data/salon.db` – SQLite database.
+- `reports/pricing_insights_report.md` – Generated pricing insights report.
+- `tests/test_queries.py` – Tests SQL query results.
+
+### How to Run
+
+**1. Install dependencies:**
+
+```bash
+pip install -r requirements.txt
+```
+
+**2. Create the SQLite database:**
+
+```bash
+python scripts/build_database.py
+```
+
+**3. Generate the pricing insights report:**
+
+```bash
+python scripts/generate_report.py
+```
+
+**4. Run the tests:**
+
+```bash
+python -m pytest -v
+```
+
+### Test Results
+All three SQL query tests passed successfully.
+
+### Report
+The generated report is available at:
+
+`reports/pricing_insights_report.md`
