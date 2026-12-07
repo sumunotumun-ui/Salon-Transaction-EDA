@@ -126,6 +126,8 @@ Open `notebooks/salon_eda.ipynb` using Jupyter Notebook or VS Code and run the n
 
 ## Testing
 
+**Important:** Before running the tests on a fresh clone, first complete Steps 2 and 3 in the How to Run section to generate the dataset and build the SQLite database. Then run `python -m pytest -v`.
+
 Automated tests using Pytest were included to check the SQL query results and project functionality.
 
 Run the tests using:
