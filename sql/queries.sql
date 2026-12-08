@@ -35,3 +35,17 @@ SELECT
 FROM transactions
 GROUP BY service
 ORDER BY average_price DESC;
+
+-- Check price variation for each service
+
+SELECT
+    service,
+    COUNT(*) AS transactions,
+    COUNT(DISTINCT price) AS different_prices,
+    MIN(price) AS minimum_price,
+    MAX(price) AS maximum_price,
+    AVG(price) AS average_price,
+    AVG(quantity) AS average_quantity
+FROM transactions
+GROUP BY service
+ORDER BY service;
