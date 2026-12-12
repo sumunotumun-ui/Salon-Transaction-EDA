@@ -6,7 +6,7 @@ This project analyses 650 sample salon transactions using Python, Pandas, SQLite
 
 It combines Exploratory Data Analysis (EDA), SQL business analysis, automated reporting and an interactive pricing dashboard to explore salon performance and potential pricing changes.
 
-The project aims to help users understand revenue trends, compare service performance and simulate how price adjustments could affect projected revenue.
+The main objective is to help users understand revenue trends, compare service performance and simulate how price adjustments could affect projected revenue.
 
 ## 2. Dataset
 
@@ -57,9 +57,9 @@ A Python reporting script automatically generates a Markdown report containing t
 
 ### 4.3 Interactive Streamlit Dashboard
 
-An interactive dashboard was developed to explore salon performance and pricing scenarios.
+An interactive dashboard was developed and deployed using Streamlit Community Cloud.
 
-Dashboard features include:
+The dashboard includes:
 
 - Total revenue KPI.
 - Average service price KPI.
@@ -70,6 +70,8 @@ Dashboard features include:
 - Historical versus projected revenue chart.
 - Service-level projection results table.
 
+Users can adjust individual service prices and explore how different pricing scenarios may affect projected revenue.
+
 ### 4.4 Pricing and Elasticity Analysis
 
 Exploratory price elasticity estimates were calculated using log-log regression of transaction quantity against price for each service.
@@ -78,27 +80,29 @@ The dashboard uses these estimates to simulate possible revenue changes when ser
 
 **Important limitation:** The calculated R-squared values are very low. Therefore, the elasticity estimates have limited predictive reliability. The dashboard presents scenario-based projections, not guaranteed business outcomes or proven customer behaviour.
 
-## 5. Dashboard Demonstrations
+## 5. Live Interactive Dashboard
 
-The following videos demonstrate the interactive Streamlit dashboard and its pricing scenario exploration features.
+The application is deployed using Streamlit Community Cloud and is publicly accessible.
 
-**Video 1 – Dashboard Demonstration**
+**Live Dashboard:**
 
-[Watch Dashboard Demonstration – Video 1](https://drive.google.com/file/d/1Or4aAEeKCmPxihkqjcvt9LIDPbG2BJ7D/view?usp=drive_link)
+https://salon-transaction-eda-5anmupr68nrjudtoost7q9.streamlit.app/
 
-**Video 2 – Dashboard Demonstration**
+The application allows users to explore salon performance, adjust service prices and examine projected revenue scenarios.
 
-[Watch Dashboard Demonstration – Video 2](https://drive.google.com/file/d/1Shx9J6VE3vpMJ98UQSEG_TlbaS299EUW/view?usp=drive_link)
+## 6. Dashboard Demonstration Videos
 
-These recordings provide a visual demonstration of the dashboard and its interactive functionality.
+The following recordings provide demonstrations of the interactive Streamlit dashboard.
 
-## 6. Live Streamlit Dashboard
+### Video 1 – Dashboard Demonstration
 
-The interactive dashboard is deployed using Streamlit Community Cloud.
+[Watch Video 1](https://drive.google.com/file/d/1Or4aAEeKCmPxihkqjcvt9LIDPbG2BJ7D/view?usp=drive_link)
 
-**Live Dashboard:** [Insert your deployed Streamlit application URL here]
+### Video 2 – Dashboard Demonstration
 
-Users can access the application to explore salon performance, adjust service prices and examine projected revenue scenarios.
+[Watch Video 2](https://drive.google.com/file/d/1Shx9J6VE3vpMJ98UQSEG_TlbaS299EUW/view?usp=drive_link)
+
+These recordings provide visual evidence of the dashboard interface and its interactive features.
 
 ## 7. Project Structure
 
@@ -171,17 +175,19 @@ Open `notebooks/salon_eda.ipynb` using Jupyter Notebook or VS Code.
 
 ## 9. Streamlit Cloud Deployment
 
-The interactive dashboard was deployed using Streamlit Community Cloud.
+The application was deployed using Streamlit Community Cloud.
 
 Deployment process:
 
-1. Push the project files to a GitHub repository.
+1. Upload the project files to a GitHub repository.
 2. Visit [Streamlit Community Cloud](https://share.streamlit.io/).
 3. Sign in using GitHub.
 4. Select the salon project repository.
 5. Select `app.py` as the main application file.
 6. Deploy the application.
 7. Access the dashboard using its public URL.
+
+The deployed application was also tested in Chrome Incognito mode to confirm that it could be accessed without signing in.
 
 ## 10. Testing
 
@@ -212,7 +218,8 @@ Through this project, the following outcomes were achieved:
 - Implemented service-level price adjustment simulations.
 - Calculated exploratory price elasticity estimates.
 - Created automated tests for project functionality.
-- Deployed the interactive dashboard for online access.
+- Deployed the interactive dashboard for public online access.
+- Prepared video demonstrations of the dashboard.
 
 ## 12. Author
 
