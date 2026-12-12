@@ -59,7 +59,7 @@ A Python reporting script automatically generates a Markdown report containing t
 
 An interactive dashboard was developed and deployed using Streamlit Community Cloud.
 
-The dashboard includes:
+Dashboard features include:
 
 - Total revenue KPI.
 - Average service price KPI.
@@ -86,23 +86,21 @@ The application is deployed using Streamlit Community Cloud and is publicly acce
 
 **Live Dashboard:**
 
-https://salon-transaction-eda-5anmupr68nrjudtoost7q9.streamlit.app/
+[Open the Glow Beauty Salon Interactive Pricing Dashboard](https://salon-transaction-eda-5anmupr68nrjudtoost7q9.streamlit.app/)
 
 The application allows users to explore salon performance, adjust service prices and examine projected revenue scenarios.
 
-## 6. Dashboard Demonstration Videos
+The deployed application was tested using Chrome Incognito mode to confirm that it can be accessed without signing in.
 
-The following recordings provide demonstrations of the interactive Streamlit dashboard.
+## 6. Dashboard Demonstration Video
 
-### Video 1 – Dashboard Demonstration
+The following 2–3 minute recording demonstrates the interactive Streamlit dashboard and its pricing scenario exploration functionality.
 
-[Watch Video 1](https://drive.google.com/file/d/1Or4aAEeKCmPxihkqjcvt9LIDPbG2BJ7D/view?usp=drive_link)
+**Interactive Dashboard Demonstration (2–3 minutes):**
 
-### Video 2 – Dashboard Demonstration
+[Watch the Streamlit Dashboard Demonstration](https://drive.google.com/file/d/1SvELBCOFsAo7z8DLi4MWcT6f_b7Az_dy/view?usp=drive_link)
 
-[Watch Video 2](https://drive.google.com/file/d/1Shx9J6VE3vpMJ98UQSEG_TlbaS299EUW/view?usp=drive_link)
-
-These recordings provide visual evidence of the dashboard interface and its interactive features.
+The demonstration showcases the dashboard KPIs, historical revenue chart, interactive price adjustment slider and updated projected revenue chart.
 
 ## 7. Project Structure
 
@@ -187,7 +185,7 @@ Deployment process:
 6. Deploy the application.
 7. Access the dashboard using its public URL.
 
-The deployed application was also tested in Chrome Incognito mode to confirm that it could be accessed without signing in.
+The deployed application was tested in Chrome Incognito mode to confirm public accessibility.
 
 ## 10. Testing
 
@@ -219,7 +217,7 @@ Through this project, the following outcomes were achieved:
 - Calculated exploratory price elasticity estimates.
 - Created automated tests for project functionality.
 - Deployed the interactive dashboard for public online access.
-- Prepared video demonstrations of the dashboard.
+- Prepared a demonstration video showcasing the dashboard's functionality.
 
 ## 12. Author
 
